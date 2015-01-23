@@ -1,4 +1,3 @@
-# References
 This is a list of references that are useful in the study of graphs/complex networks.
 
 ## Classic/General
