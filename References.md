@@ -38,6 +38,7 @@ This is a list of references that are useful in the study of graphs/complex netw
 * Albert R, Jeong H, Barabasi A. _Error and attack tolerance of complex networks_. Nature, 2000, 406:378-382.
 * Holme P & Kim BJ. _Attack vulnerability of complex networks_. Physical Review E, 2002, 65:056109.
 * Crucitti P, Latora V, Marchiori M, Rapisarda A. _Efficiency of scale-free networks: error and attack tolerance_. Physica A, 2003, 320:622-642.
+* Latora V & Marchiori M. _Variability and protection of infrastructure networks_. Physical Review E, 71:015103.
 
 ## Network measures
 * **Assortativity**: Newman MEJ. _Assortative mixing in networks_. Physical Review Letters, 2002, 89(20):208701.
