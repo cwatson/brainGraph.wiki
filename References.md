@@ -35,11 +35,11 @@ This is a list of references that are useful in the study of graphs/complex netw
 * Trajanovski S, Kuipers FA, Martin-Hernandez J, van Mieghem P. _Generating graphs that approach a prescribed modularity_. Computer Communications, 2013, 36:363-372.
 
 ## Vulnerability/robustness/attack
-* Achard S, Salvador R, Whitcher B, Suckling J, Bullmore E. _A resilient, low-frequency, small-world human brain functional network with highly connected association cortical hubs_. J Neurosci, 2006, 26(1):63-72.
 * Albert R, Jeong H, Barabasi A. _Error and attack tolerance of complex networks_. Nature, 2000, 406:378-382.
 * Holme P & Kim BJ. _Attack vulnerability of complex networks_. Physical Review E, 2002, 65:056109.
 * Crucitti P, Latora V, Marchiori M, Rapisarda A. _Efficiency of scale-free networks: error and attack tolerance_. Physica A, 2003, 320:622-642.
 * Latora V & Marchiori M. _Vulnerability and protection of infrastructure networks_. Physical Review E, 2005, 71:015103.
+* Achard S, Salvador R, Whitcher B, Suckling J, Bullmore E. _A resilient, low-frequency, small-world human brain functional network with highly connected association cortical hubs_. J Neurosci, 2006, 26(1):63-72.
 
 ## Network measures
 * **Assortativity**: Newman MEJ. _Assortative mixing in networks_. Physical Review Letters, 2002, 89(20):208701.
